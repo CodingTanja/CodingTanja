@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title description">
+<title id="title">CodingTanja — a little logic, a little magic</title><desc id="description">Pastel coding nook with a frog reading a book, a cow using a laptop and a stack of books.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fae0ef"/><stop offset=".50" stop-color="#e8ddff"/><stop offset="1" stop-color="#d5eafe"/></linearGradient>
+ <linearGradient id="desk" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#f9deea"/><stop offset="1" stop-color="#e4b7d5"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#806398" opacity=".14"/></pattern>
+ <g id="spark" fill="none" stroke="#9978b3" stroke-width="2.2" stroke-linecap="round"><path d="M0 -7V7M-7 0H7"/><path d="M-3 -3L3 3M3 -3L-3 3" opacity=".55"/></g>
+</defs>
+<rect x="1" y="1" width="998" height="338" rx="26" fill="url(#bg)" stroke="#d7bddf" stroke-width="2"/>
+<rect x="15" y="15" width="970" height="310" rx="19" fill="url(#dots)" stroke="#fff" stroke-opacity=".65"/>
+<path d="M0 292Q145 256 282 291T550 292Q660 285 738 301T1000 282V313Q1000 340 973 340H27Q0 340 0 313Z" fill="#fff" opacity=".30"/>
+<g font-family="DejaVu Sans,Verdana,sans-serif" fill="#514166">
+ <text x="54" y="69" font-size="12" font-weight="bold" letter-spacing="3.2">THE COZY CODE CORNER</text>
+ <text x="50" y="145" font-size="62" font-family="Georgia,DejaVu Serif,serif" font-weight="bold" letter-spacing="-2">CodingTanja</text>
+ <path d="M55 166H421" stroke="#a88eca" stroke-width="1.5" stroke-dasharray="3 5"/>
+ <text x="55" y="199" font-size="22" font-weight="bold">A little logic, a little magic.</text>
+ <text x="55" y="229" font-size="15" fill="#725d86">Building software, collecting stories &amp; loving little creatures.</text>
+ <rect x="54" y="254" width="119" height="31" rx="15.5" fill="#fff" opacity=".68"/><text x="113.5" y="274" font-size="12" text-anchor="middle" font-weight="bold">CODE &lt;/&gt;</text>
+ <rect x="181" y="254" width="115" height="31" rx="15.5" fill="#f3d0e7"/><text x="238.5" y="274" font-size="12" text-anchor="middle" font-weight="bold">READ ✦</text>
+ <rect x="304" y="254" width="114" height="31" rx="15.5" fill="#d2e7fb"/><text x="361" y="274" font-size="12" text-anchor="middle" font-weight="bold">CREATE ♡</text>
+</g>
+<g><use href="#spark" x="527" y="54"/><use href="#spark" x="956" y="84"/><use href="#spark" x="907" y="43"/><use href="#spark" x="593" y="98"/><circle cx="948" cy="155" r="3" fill="#fff"/><circle cx="555" cy="125" r="3" fill="#fff"/></g>
+<!-- arched pastel reading nook -->
+<path d="M574 255V136a184 116 0 0 1 368 0v119" fill="#fdf9ff" opacity=".63" stroke="#fff" stroke-width="3"/>
+<path d="M590 257V137a168 101 0 0 1 336 0v120" fill="none" stroke="#dcc9ed" stroke-width="1.5"/>
+<ellipse cx="756" cy="277" rx="197" ry="17" fill="#77608e" opacity=".12"/>
+<!-- books on desk -->
+<g transform="translate(550 210)" stroke="#79658e" stroke-width="2.5" stroke-linejoin="round">
+ <rect x="0" y="36" width="109" height="18" rx="4" fill="#c6dfff"/><path d="M6 40H96V50H6" fill="#fdf9ff"/><path d="M10 44H91M10 47H91" stroke="#b1b8cc" stroke-width=".8"/>
+ <rect x="8" y="17" width="112" height="19" rx="4" fill="#e1c8f6"/><path d="M14 21H106V32H14" fill="#fdf9ff"/><path d="M18 25H101M18 28H101" stroke="#b1b8cc" stroke-width=".8"/>
+ <rect x="2" y="0" width="99" height="17" rx="4" fill="#f2bcda"/><path d="M8 4H88V13H8" fill="#fdf9ff"/>
+ <path d="M72 4V20L77 16L82 20V4" fill="#f4a8ba" stroke="none"/>
+</g>
+<!-- frog, nestled beside a book -->
+<g transform="translate(635 101)" stroke="#657c72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+ <ellipse cx="55" cy="131" rx="55" ry="29" fill="#a8d7ba"/>
+ <ellipse cx="15" cy="148" rx="24" ry="8" fill="#a8d7ba"/><ellipse cx="92" cy="148" rx="24" ry="8" fill="#a8d7ba"/>
+ <path d="M5 70C5 45 21 29 41 30H72C94 30 111 47 111 70V88C111 115 85 131 58 131S5 115 5 88Z" fill="#b9e2c6"/>
+ <circle cx="26" cy="38" r="22" fill="#b9e2c6"/><circle cx="90" cy="38" r="22" fill="#b9e2c6"/>
+ <circle cx="26" cy="39" r="12" fill="#fffcf8" stroke="none"/><circle cx="90" cy="39" r="12" fill="#fffcf8" stroke="none"/>
+ <circle cx="29" cy="40" r="5.5" fill="#39554b" stroke="none"/><circle cx="87" cy="40" r="5.5" fill="#39554b" stroke="none"/>
+ <circle cx="30.5" cy="38" r="1.6" fill="#fff" stroke="none"/><circle cx="88.5" cy="38" r="1.6" fill="#fff" stroke="none"/>
+ <ellipse cx="19" cy="76" rx="10" ry="5" fill="#f2b8c5" stroke="none"/><ellipse cx="98" cy="76" rx="10" ry="5" fill="#f2b8c5" stroke="none"/>
+ <path d="M46 76Q58 87 70 76" fill="none"/>
+ <path d="M18 103Q36 94 58 111Q78 94 99 103V144Q77 136 58 151Q36 137 18 145Z" fill="#c0b3e4" stroke="#79658e"/>
+ <path d="M22 100Q39 96 58 110Q77 96 95 100V137Q75 134 58 147Q40 134 22 137Z" fill="#fff8f1" stroke="#79658e"/>
+ <path d="M58 111V147M30 111Q41 110 50 118M30 119Q41 119 50 127M66 118Q77 110 87 111M66 127Q77 119 87 119" stroke="#ac9eb7" stroke-width="1.4" fill="none"/>
+ <ellipse cx="16" cy="119" rx="8" ry="10" fill="#a8d7ba"/><ellipse cx="100" cy="119" rx="8" ry="10" fill="#a8d7ba"/>
+</g>
+<!-- cow with coding laptop -->
+<g transform="translate(786 87)" stroke="#66556f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+ <ellipse cx="68" cy="139" rx="54" ry="46" fill="#fcf7f4"/>
+ <path d="M29 130Q39 116 51 129L49 161Q24 164 29 130" fill="#b3a5cf" stroke="none"/>
+ <path d="M17 56Q-10 37 -9 63Q0 82 22 75M118 56Q145 37 144 63Q135 82 113 75" fill="#fcf7f4"/>
+ <path d="M10 59Q0 51 0 62Q3 69 14 69M125 59Q135 51 135 62Q132 69 121 69" fill="#eebcd3" stroke="none"/>
+ <path d="M31 36Q21 14 31 9Q43 10 46 31M103 36Q113 14 103 9Q91 10 88 31" fill="#e4d4bc"/>
+ <path d="M12 69C12 36 38 25 68 25S124 36 124 69V88C124 121 100 136 68 136S12 121 12 88Z" fill="#fffcf8"/>
+ <path d="M16 62Q19 37 40 31Q59 42 46 61Q33 74 16 62M103 39Q121 51 123 71Q104 81 93 65Q88 50 103 39" fill="#aaa0c3" stroke="none"/>
+ <circle cx="43" cy="76" r="5.5" fill="#493c56" stroke="none"/><circle cx="93" cy="76" r="5.5" fill="#493c56" stroke="none"/>
+ <circle cx="44.6" cy="74" r="1.6" fill="#fff" stroke="none"/><circle cx="94.6" cy="74" r="1.6" fill="#fff" stroke="none"/>
+ <ellipse cx="68" cy="105" rx="36" ry="20" fill="#f2bbd4"/>
+ <ellipse cx="55" cy="101" rx="4" ry="3" fill="#ae7097" stroke="none"/><ellipse cx="81" cy="101" rx="4" ry="3" fill="#ae7097" stroke="none"/><path d="M63 113Q68 117 73 113" stroke="#ae7097" fill="none"/>
+ <ellipse cx="24" cy="89" rx="9" ry="4" fill="#eebcd3" stroke="none"/><ellipse cx="111" cy="89" rx="9" ry="4" fill="#eebcd3" stroke="none"/>
+ <path d="M41 25Q36 11 53 18Q68 26 81 17Q99 11 95 27Q82 42 69 32Q53 42 41 25Z" fill="#e9b5d9" stroke="#9978b3"/>
+ <ellipse cx="68" cy="26" rx="6" ry="5" fill="#dd9ec9" stroke="#9978b3"/>
+</g>
+<!-- laptop and desk -->
+<g stroke="#78678e" stroke-width="2.6" stroke-linejoin="round">
+ <path d="M811 213H925L935 267H801Z" fill="#c0bceb"/><path d="M816 217H920L928 260H808Z" fill="#e8e4fa" stroke="none"/>
+ <path d="M855 234L846 242L855 250M880 234L889 242L880 250M872 232L863 252" fill="none" stroke="#8872b9" stroke-width="3.2" stroke-linecap="round"/>
+ <path d="M793 267H943L938 274H798Z" fill="#b1a6d9"/>
+</g>
+<path d="M531 275H960V286H531Z" fill="url(#desk)" stroke="#ae88ae" stroke-width="2"/><path d="M545 286H946V294H545Z" fill="#cba9d5"/>
+<g transform="translate(754 60)" fill="#eeb5ce" stroke="#ab7ba4" stroke-width="1.5"><path d="M0 5C-10-8-20 1-13 12L0 25L13 12C20 1 10-8 0 5Z"/></g>
+</svg>

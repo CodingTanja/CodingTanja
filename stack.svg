@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="114" viewBox="0 0 1000 114" role="img" aria-label="C sharp, dot NET, SQL, SQLite, Git and Visual Studio">
+<g font-family="DejaVu Sans,Verdana,sans-serif" fill="#514166" font-size="16" font-weight="bold" text-anchor="middle">
+<g transform="translate(0 0)"><rect x="2" y="2" width="156" height="110" rx="16" fill="#e6d7f8" stroke="#d5bfe9"/><text x="80" y="50" font-size="28">C#</text><text x="80" y="82" font-size="14">C SHARP</text></g>
+<g transform="translate(168 0)"><rect x="2" y="2" width="156" height="110" rx="16" fill="#f5d6e8" stroke="#e9bdd7"/><text x="80" y="50" font-size="28">.NET</text><text x="80" y="82" font-size="14">FRAMEWORK</text></g>
+<g transform="translate(336 0)"><rect x="2" y="2" width="156" height="110" rx="16" fill="#d7e8fb" stroke="#bfd8f1"/><ellipse cx="80" cy="31" rx="19" ry="7" fill="#9dbde5"/><path d="M61 31V52Q80 66 99 52V31M61 41Q80 53 99 41" fill="none" stroke="#667fa6" stroke-width="2"/><text x="80" y="82" font-size="14">SQL</text></g>
+<g transform="translate(504 0)"><rect x="2" y="2" width="156" height="110" rx="16" fill="#e6d7f8" stroke="#d5bfe9"/><text x="80" y="51" font-size="25">SQLite</text><text x="80" y="82" font-size="14">DATABASE</text></g>
+<g transform="translate(672 0)"><rect x="2" y="2" width="156" height="110" rx="16" fill="#f5d6e8" stroke="#e9bdd7"/><path d="M67 24V52M67 34Q90 34 90 49" stroke="#9978b3" stroke-width="3" fill="none"/><g fill="#9978b3"><circle cx="67" cy="24" r="5"/><circle cx="67" cy="52" r="5"/><circle cx="90" cy="49" r="5"/></g><text x="80" y="82" font-size="14">GIT</text></g>
+<g transform="translate(840 0)"><rect x="2" y="2" width="156" height="110" rx="16" fill="#d7e8fb" stroke="#bfd8f1"/><text x="80" y="50" font-size="27">&lt;/&gt;</text><text x="80" y="82" font-size="13">VISUAL STUDIO</text></g>
+</g></svg>
